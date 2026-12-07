@@ -1,0 +1,8 @@
+import "./CardGrid.css";
+export function CardGrid({ children }) {
+  return (
+<div className="card-grid">
+          {children}
+    </div>
+  );
+}

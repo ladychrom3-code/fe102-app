@@ -1,0 +1,49 @@
+.profile-card {
+  background: #050509; /* very dark card */
+  color: #fef5ff; /* light text with a tiny pink tint */
+  border: 1px solid #3a143a; /* subtle dark pink border */
+  border-radius: 16px;
+  padding: 20px;
+  width: 260px;
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.profile-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #ffe4ff; /* brighter for the name */
+}
+
+.profile-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #cba3cb; /* muted pink-lavender for secondary text */
+}
+
+/* Featured: stronger neon pink glow + brighter border */
+.profile-card--featured {
+  border-color: #ff2fbf; /* neon pink border */
+  box-shadow:
+    0 0 24px rgba(255, 47, 191, 0.9), /* neon glow */
+    0 0 60px rgba(255, 47, 191, 0.5); /* outer soft glow */
+}
+
+/* Hover: all cards react, but still less intense than the featured glow */
+.profile-card:hover {
+  transform: translateY(-4px);
+  border-color: #ff5fd8;
+  box-shadow:
+    0 10px 28px rgba(0, 0, 0, 0.9),
+    0 0 20px rgba(255, 95, 216, 0.5);
+}
